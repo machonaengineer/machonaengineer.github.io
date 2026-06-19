@@ -755,6 +755,21 @@ button {
   font-size: 13px;
 }
 
+.application-context {
+  margin-bottom: 18px;
+  padding: 14px 16px;
+  color: var(--color-blue);
+  background: #edf9fb;
+  border: 1px solid rgba(0, 166, 189, 0.28);
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.application-context[hidden] {
+  display: none;
+}
+
 .mt-22 {
   margin-top: 22px;
 }

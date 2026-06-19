@@ -50,8 +50,38 @@
     });
   });
 
+  const params = new URLSearchParams(window.location.search);
+  const sourceJobId = params.get("job_id") || "";
+  const sourceJobTitle = params.get("job_title") || "";
+  const sourceJobUrl = params.get("job_url") || document.referrer || "";
+  const inquiryType = params.get("inquiry_type") || (sourceJobId ? "career" : "");
+
   document.querySelectorAll("[data-demo-form]").forEach((form) => {
     const message = form.querySelector("[data-form-message]");
+    const context = form.querySelector("[data-application-context]");
+
+    const setFieldValue = (name, value) => {
+      const field = form.querySelector(`[name="${name}"]`);
+      if (field && value) field.value = value;
+    };
+
+    if (sourceJobId) {
+      setFieldValue("source_type", "job");
+      setFieldValue("source_job_id", sourceJobId);
+      setFieldValue("source_job_title", sourceJobTitle);
+      setFieldValue("source_job_url", sourceJobUrl);
+
+      if (context) {
+        const titleText = sourceJobTitle ? ` / ${sourceJobTitle}` : "";
+        context.hidden = false;
+        context.textContent = `応募元求人: ${sourceJobId}${titleText}`;
+      }
+    }
+
+    if (inquiryType) {
+      const radio = form.querySelector(`input[name="inquiry_type"][value="${inquiryType}"]`);
+      if (radio) radio.checked = true;
+    }
 
     form.addEventListener("submit", (event) => {
       event.preventDefault();
@@ -61,7 +91,8 @@
       }
 
       if (message) {
-        message.textContent = "入力内容を確認しました。OWLet実装時は送信先フォームに接続してください。";
+        const jobText = sourceJobId ? `応募元求人ID: ${sourceJobId} も送信対象に含まれます。` : "";
+        message.textContent = `入力内容を確認しました。OWLet実装時は送信先フォームに接続してください。${jobText}`;
       }
     });
   });

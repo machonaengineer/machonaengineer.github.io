@@ -1,0 +1,2 @@
+application_id,created_at,source_type,source_job_id,source_job_title,source_job_url,full_name,email,phone,current_status,message,privacy_agreement
+APP-20260619-0001,2026-06-19T12:00:00+09:00,job,FS-IT-0001,Webアプリケーションエンジニア,job-detail.html,山田 太郎,test@example.com,090-0000-0000,会社員,この求人について相談したいです,true

@@ -1,0 +1,4 @@
+job_id,status,slug,title,role,salary_text,location,employment_type,remote_type,updated_at
+FS-IT-0001,公開,web-application-engineer,Webアプリケーションエンジニア,Webアプリケーションエンジニア,年収650〜950万円,東京都,正社員,ハイブリッド,2026-06-19
+FS-IT-0002,公開,dx-project-manager,DXプロジェクトマネージャー,PM,年収750〜1,100万円,東京都,正社員,ハイブリッド,2026-06-19
+FS-IT-0003,公開,cloud-infrastructure-engineer,クラウドインフラエンジニア,インフラエンジニア,年収600〜900万円,東京都,正社員,リモート可,2026-06-19

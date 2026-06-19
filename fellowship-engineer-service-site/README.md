@@ -5,6 +5,9 @@
 ## 成果物
 
 - `docs/01_information_architecture.md`: 情報設計、サイトマップ、ワイヤー、SEO、CMS項目定義
+- `docs/02_job_database_application_tracking.md`: 求人DBと応募元求人IDのトラッキング設計
+- `data/jobs.sample.csv`: 求人マスターのサンプル
+- `data/applications.sample.csv`: 応募管理データのサンプル
 - `index.html`: トップページ
 - `freelance.html`: フリーランス支援ページ
 - `career.html`: 転職支援ページ
@@ -38,5 +41,7 @@ http://localhost:4173/
 
 - `data-component` 属性単位でブロックを分割できます。
 - 案件カードは案件CMS、求人カードは求人CMSのループに置き換える想定です。
+- 求人CMSの主キーは社内求人IDと同じ `job_id` にしてください。
+- 求人応募フォームには `source_job_id` / `source_job_title` / `source_job_url` をhidden項目として送信してください。
 - フォームはOWLetのフォーム機能へ接続してください。静的版では送信テスト用のメッセージ表示のみ行います。
 - 許可番号、会社概要、規約URLは本番反映前に公式情報で再確認してください。
