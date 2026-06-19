@@ -1,0 +1,42 @@
+# Fellowship Engineer Hub
+
+株式会社フェローシップ向けのITエンジニア人材サービスサイト静的プロトタイプです。
+
+## 成果物
+
+- `docs/01_information_architecture.md`: 情報設計、サイトマップ、ワイヤー、SEO、CMS項目定義
+- `index.html`: トップページ
+- `freelance.html`: フリーランス支援ページ
+- `career.html`: 転職支援ページ
+- `business.html`: 企業向けページ
+- `projects.html` / `project-detail.html`: 案件一覧・案件詳細テンプレート
+- `jobs.html` / `job-detail.html`: 求人一覧・求人詳細テンプレート
+- `columns.html` / `column-detail.html`: コラム一覧・コラム詳細テンプレート
+- `consultation.html`: 無料相談フォームページ
+- `privacy.html` / `terms.html` / `company.html`: 法務・会社概要ページ
+- `assets/css/styles.css`: 共通CSS
+- `assets/js/main.js`: 共通JavaScript
+- `assets/img/fellowship-engineer-hero.png`: ChatGPT生成のヒーロー画像
+- `components/owlet-components.html`: OWLet移植用コンポーネント抜粋
+
+## ローカル確認
+
+PowerShellで以下を実行してください。
+
+```powershell
+cd C:\Users\jr80w\fellowship-engineer-service-site
+python -m http.server 4173
+```
+
+ブラウザで以下を開きます。
+
+```text
+http://localhost:4173/
+```
+
+## OWLet実装メモ
+
+- `data-component` 属性単位でブロックを分割できます。
+- 案件カードは案件CMS、求人カードは求人CMSのループに置き換える想定です。
+- フォームはOWLetのフォーム機能へ接続してください。静的版では送信テスト用のメッセージ表示のみ行います。
+- 許可番号、会社概要、規約URLは本番反映前に公式情報で再確認してください。

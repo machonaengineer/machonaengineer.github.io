@@ -1,0 +1,148 @@
+<!--
+  Fellowship Engineer Hub OWLet components
+  CSS: /assets/css/styles.css
+  JS: /assets/js/main.js
+  使い方: OWLetの各ページブロックに section 単位で貼り付ける想定です。
+-->
+
+<!-- common-header -->
+<header class="site-header" data-component="common-header">
+  <div class="header-inner">
+    <a class="brand" href="/">
+      <span class="brand-mark" aria-hidden="true">F</span>
+      <span>Fellowship Engineer Hub<span class="brand-sub">by Fellowship Inc.</span></span>
+    </a>
+    <nav class="site-nav" data-site-nav aria-label="グローバルナビゲーション">
+      <a href="/freelance/">フリーランス支援</a>
+      <a href="/career/">転職支援</a>
+      <a href="/business/">企業向け</a>
+      <a href="/projects/">案件を探す</a>
+      <a href="/jobs/">求人を探す</a>
+      <a href="/columns/">コラム</a>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn-secondary" href="/consultation/">無料相談</a>
+      <a class="btn btn-primary" href="/consultation/">相談する</a>
+      <button class="menu-toggle" type="button" data-menu-toggle aria-label="メニューを開閉する" aria-expanded="false">
+        <span aria-hidden="true"></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- hero-home -->
+<section class="hero" data-component="hero-home">
+  <div class="hero-inner">
+    <div class="hero-content">
+      <p class="eyebrow">IT engineer talent service</p>
+      <h1>エンジニアの次の働き方を、案件とキャリアの両面から考える。</h1>
+      <p class="hero-lead">
+        株式会社フェローシップは、エンド直・プライム案件を中心としたフリーランス案件紹介と、ITエンジニア専門の正社員転職支援を横断して提案します。
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="/consultation/">無料で相談する</a>
+        <a class="btn btn-secondary" href="/projects/">案件・求人を探す</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- three-route-cards -->
+<section class="hero-routes" aria-label="目的別導線" data-component="three-route-cards">
+  <a class="route-card" href="/freelance/">
+    <span class="route-icon" aria-hidden="true">01</span>
+    <span>
+      <h2>フリーランス案件を探す</h2>
+      <p>単価、商流、稼働条件を確認しながら、参画先を相談できます。</p>
+    </span>
+  </a>
+  <a class="route-card" href="/career/">
+    <span class="route-icon" aria-hidden="true">02</span>
+    <span>
+      <h2>正社員転職を相談する</h2>
+      <p>応募前のキャリア整理から、求人提案、選考支援まで対応します。</p>
+    </span>
+  </a>
+  <a class="route-card" href="/business/">
+    <span class="route-icon" aria-hidden="true">03</span>
+    <span>
+      <h2>企業として人材を相談する</h2>
+      <p>正社員採用、業務委託人材、プロジェクト体制づくりを支援します。</p>
+    </span>
+  </a>
+</section>
+
+<!-- project-card: OWLet案件CMSループ内で使用 -->
+<article class="project-card" data-component="project-card">
+  <div class="card-kicker">
+    <span class="label">エンド直</span>
+    <span class="label-green">一部リモート</span>
+  </div>
+  <p class="price">月額80〜100万円</p>
+  <h3>{{案件名}}</h3>
+  <p>{{案件概要}}</p>
+  <div class="card-meta">
+    <span>{{職種}}</span>
+    <span>{{勤務地}} / {{稼働日数}}</span>
+    <span>{{技術スタック}}</span>
+  </div>
+  <div class="card-footer">
+    <span class="tag">{{商流}}</span>
+    <a class="text-link" href="{{案件詳細URL}}">詳細を見る</a>
+  </div>
+</article>
+
+<!-- job-card: OWLet求人CMSループ内で使用 -->
+<article class="job-card" data-component="job-card">
+  <div class="card-kicker">
+    <span class="label">自社サービス</span>
+    <span class="label-green">ハイブリッド</span>
+  </div>
+  <p class="price">年収650〜950万円</p>
+  <h3>{{求人名}}</h3>
+  <p>{{求人概要}}</p>
+  <div class="card-meta">
+    <span>{{技術スタック}}</span>
+    <span>{{勤務地}}</span>
+    <span>{{雇用形態}}</span>
+  </div>
+  <div class="card-footer">
+    <span class="tag">{{特徴タグ}}</span>
+    <a class="text-link" href="{{求人詳細URL}}">詳細を見る</a>
+  </div>
+</article>
+
+<!-- faq-accordion -->
+<section class="section section-soft" data-component="faq-accordion">
+  <div class="container">
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow">FAQ</p>
+        <h2>よくある質問</h2>
+      </div>
+    </div>
+    <div class="faq-list">
+      <article class="faq-item">
+        <button class="faq-question" type="button" data-faq-button aria-expanded="false" aria-controls="faq-sample-1">
+          フリーランスと転職のどちらで相談すべきか決まっていません。
+        </button>
+        <div class="faq-answer" id="faq-sample-1">
+          <p>決まっていない段階で問題ありません。現在の状況、希望年収、働き方、技術志向を整理し、両方の選択肢を比較します。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- final-cta -->
+<section class="section-compact" data-component="final-cta">
+  <div class="container">
+    <div class="cta-panel">
+      <div>
+        <h2>まだ条件が固まっていなくても、相談できます。</h2>
+        <p>案件、転職、採用のどれから話すべきかを一緒に整理します。</p>
+      </div>
+      <a class="btn btn-secondary" href="/consultation/">無料で相談する</a>
+    </div>
+  </div>
+</section>

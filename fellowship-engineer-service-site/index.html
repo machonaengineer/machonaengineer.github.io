@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ITエンジニア向け案件紹介・転職支援｜株式会社フェローシップ</title>
+  <meta name="description" content="株式会社フェローシップのITエンジニア向けサービス。エンド直・プライム案件を中心としたフリーランス案件紹介と、正社員転職支援を相談できます。">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header" data-component="common-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="Fellowship Engineer Hub トップ">
+        <span class="brand-mark" aria-hidden="true">F</span>
+        <span>Fellowship Engineer Hub<span class="brand-sub">by Fellowship Inc.</span></span>
+      </a>
+      <nav class="site-nav" data-site-nav aria-label="グローバルナビゲーション">
+        <a href="freelance.html">フリーランス支援</a>
+        <a href="career.html">転職支援</a>
+        <a href="business.html">企業向け</a>
+        <a href="projects.html">案件を探す</a>
+        <a href="jobs.html">求人を探す</a>
+        <a href="columns.html">コラム</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-secondary" href="consultation.html">無料相談</a>
+        <a class="btn btn-primary" href="consultation.html">相談する</a>
+        <button class="menu-toggle" type="button" data-menu-toggle aria-label="メニューを開閉する" aria-expanded="false">
+          <span aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" data-component="hero-home">
+      <div class="hero-inner">
+        <div class="hero-content">
+          <p class="eyebrow">IT engineer talent service</p>
+          <h1>エンジニアの次の働き方を、案件とキャリアの両面から考える。</h1>
+          <p class="hero-lead">
+            株式会社フェローシップは、エンド直・プライム案件を中心としたフリーランス案件紹介と、ITエンジニア専門の正社員転職支援を横断して提案します。
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="consultation.html">無料で相談する</a>
+            <a class="btn btn-secondary" href="projects.html">案件・求人を探す</a>
+          </div>
+          <ul class="hero-badges" aria-label="サービスの特徴">
+            <li>エンド直・プライム中心</li>
+            <li>フリーランス・転職を横断相談</li>
+            <li>商流・条件の透明性を重視</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="hero-routes" aria-label="目的別導線" data-component="three-route-cards">
+      <a class="route-card" href="freelance.html">
+        <span class="route-icon" aria-hidden="true">01</span>
+        <span>
+          <h2>フリーランス案件を探す</h2>
+          <p>単価、商流、稼働条件を確認しながら、参画先を相談できます。</p>
+        </span>
+      </a>
+      <a class="route-card" href="career.html">
+        <span class="route-icon" aria-hidden="true">02</span>
+        <span>
+          <h2>正社員転職を相談する</h2>
+          <p>応募前のキャリア整理から、求人提案、選考支援まで対応します。</p>
+        </span>
+      </a>
+      <a class="route-card" href="business.html">
+        <span class="route-icon" aria-hidden="true">03</span>
+        <span>
+          <h2>企業として人材を相談する</h2>
+          <p>正社員採用、業務委託人材、プロジェクト体制づくりを支援します。</p>
+        </span>
+      </a>
+    </section>
+
+    <section class="section" id="search" data-component="quick-search">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Search</p>
+            <h2>条件から案件・求人を探す</h2>
+            <p>OWLet実装時は案件CMS・求人CMSの検索条件に接続します。</p>
+          </div>
+        </div>
+        <form class="quick-search" data-search-form>
+          <input type="hidden" name="search_type" value="projects">
+          <label>キーワード
+            <input name="keyword" type="search" placeholder="Java, PM, AWS など">
+          </label>
+          <label>職種
+            <select name="role">
+              <option value="">すべて</option>
+              <option>バックエンド</option>
+              <option>フロントエンド</option>
+              <option>PM・PMO</option>
+              <option>インフラ</option>
+            </select>
+          </label>
+          <label>働き方
+            <select name="work_style">
+              <option value="">すべて</option>
+              <option>フルリモート</option>
+              <option>ハイブリッド</option>
+              <option>週4相談可</option>
+              <option>正社員</option>
+            </select>
+          </label>
+          <label>勤務地
+            <select name="location">
+              <option value="">すべて</option>
+              <option>東京都</option>
+              <option>神奈川県</option>
+              <option>リモート</option>
+              <option>全国</option>
+            </select>
+          </label>
+          <button class="btn btn-primary" type="submit">探す</button>
+        </form>
+        <div class="chip-list" aria-label="よく見られる条件">
+          <a class="chip" href="projects.html">エンド直</a>
+          <a class="chip" href="projects.html">月額80万円以上</a>
+          <a class="chip" href="projects.html">PM案件</a>
+          <a class="chip" href="jobs.html">自社サービス</a>
+          <a class="chip" href="jobs.html">年収700万円以上</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" data-component="feature-grid">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Value</p>
+            <h2>フェローシップが大切にする3つの透明性</h2>
+          </div>
+        </div>
+        <div class="grid-3">
+          <article class="feature-card">
+            <span class="feature-icon" aria-hidden="true">商</span>
+            <h3>商流の透明性</h3>
+            <p>エンド直、プライム直、二次請けなど、分かる範囲で商流を明確にし、判断材料をそろえます。</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon" aria-hidden="true">条</span>
+            <h3>条件の透明性</h3>
+            <p>単価、年収、勤務地、稼働日数、契約形態を整理し、曖昧なまま話を進めません。</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon" aria-hidden="true">選</span>
+            <h3>選択肢の透明性</h3>
+            <p>フリーランスと正社員転職のどちらかに無理に寄せず、今の目的に合う選択肢を一緒に考えます。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects" data-component="featured-projects">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Freelance projects</p>
+            <h2>注目のフリーランス案件</h2>
+            <p>表示例です。OWLetでは案件CMSのおすすめ表示と連動します。</p>
+          </div>
+          <a class="btn btn-secondary" href="projects.html">案件一覧を見る</a>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="card-kicker"><span class="label">エンド直</span><span class="label-green">一部リモート</span></div>
+            <p class="price">月額80〜100万円</p>
+            <h3>事業会社向け基幹システム刷新PM</h3>
+            <p>要件整理、ベンダー調整、移行計画の推進を担当するPM案件。</p>
+            <div class="card-meta"><span>PM・PMO</span><span>東京都 / 週5日</span><span>Java / AWS / API連携</span></div>
+            <div class="card-footer"><span class="tag">商流確認可</span><a class="text-link" href="project-detail.html">詳細を見る</a></div>
+          </article>
+          <article class="project-card">
+            <div class="card-kicker"><span class="label">プライム直</span><span class="label-green">フルリモート</span></div>
+            <p class="price">月額70〜90万円</p>
+            <h3>SaaSプロダクトのバックエンド開発</h3>
+            <p>機能追加、API設計、パフォーマンス改善を担う開発案件。</p>
+            <div class="card-meta"><span>バックエンド</span><span>全国 / 週5日</span><span>Go / TypeScript / GCP</span></div>
+            <div class="card-footer"><span class="tag">長期想定</span><a class="text-link" href="project-detail.html">詳細を見る</a></div>
+          </article>
+          <article class="project-card">
+            <div class="card-kicker"><span class="label">エンド直</span><span class="label-amber">週4相談可</span></div>
+            <p class="price">月額65〜85万円</p>
+            <h3>データ活用基盤の設計・実装</h3>
+            <p>データパイプライン整備、BI基盤改善、分析環境の設計支援。</p>
+            <div class="card-meta"><span>データエンジニア</span><span>東京都 / リモート併用</span><span>Python / SQL / BigQuery</span></div>
+            <div class="card-footer"><span class="tag">DX領域</span><a class="text-link" href="project-detail.html">詳細を見る</a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="jobs" data-component="featured-jobs">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Career opportunities</p>
+            <h2>注目の正社員求人</h2>
+            <p>転職前提ではなく、比較検討のための相談から受け付けます。</p>
+          </div>
+          <a class="btn btn-secondary" href="jobs.html">求人一覧を見る</a>
+        </div>
+        <div class="job-grid">
+          <article class="job-card">
+            <div class="card-kicker"><span class="label">自社サービス</span><span class="label-green">ハイブリッド</span></div>
+            <p class="price">年収650〜950万円</p>
+            <h3>Webアプリケーションエンジニア</h3>
+            <p>プロダクト改善、技術選定、開発プロセス改善まで関われるポジション。</p>
+            <div class="card-meta"><span>React / Node.js / AWS</span><span>東京都</span><span>正社員</span></div>
+            <div class="card-footer"><span class="tag">技術裁量あり</span><a class="text-link" href="job-detail.html">詳細を見る</a></div>
+          </article>
+          <article class="job-card">
+            <div class="card-kicker"><span class="label">グローバル</span><span class="label-amber">PM候補</span></div>
+            <p class="price">年収750〜1,100万円</p>
+            <h3>DX推進プロジェクトマネージャー</h3>
+            <p>業務改革、システム導入、海外拠点との連携を推進するPM求人。</p>
+            <div class="card-meta"><span>PM / DX / 業務設計</span><span>東京都</span><span>正社員</span></div>
+            <div class="card-footer"><span class="tag">上流工程</span><a class="text-link" href="job-detail.html">詳細を見る</a></div>
+          </article>
+          <article class="job-card">
+            <div class="card-kicker"><span class="label">クラウド</span><span class="label-green">リモート可</span></div>
+            <p class="price">年収600〜900万円</p>
+            <h3>クラウドインフラエンジニア</h3>
+            <p>AWS環境の設計、IaC整備、運用改善を担うインフラポジション。</p>
+            <div class="card-meta"><span>AWS / Terraform / Linux</span><span>東京都</span><span>正社員</span></div>
+            <div class="card-footer"><span class="tag">SRE志向歓迎</span><a class="text-link" href="job-detail.html">詳細を見る</a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" data-component="flow-steps">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Process</p>
+            <h2>相談から参画・入社までの流れ</h2>
+          </div>
+        </div>
+        <div class="flow">
+          <article class="flow-step"><h3>無料相談</h3><p>希望条件、現状、迷っている点を整理します。</p></article>
+          <article class="flow-step"><h3>条件整理</h3><p>案件、求人、働き方の優先順位を明確にします。</p></article>
+          <article class="flow-step"><h3>提案</h3><p>条件に合う案件・求人だけをご案内します。</p></article>
+          <article class="flow-step"><h3>面談・選考</h3><p>商談、面接、書類、条件確認を支援します。</p></article>
+          <article class="flow-step"><h3>フォロー</h3><p>参画後、入社後も必要に応じて相談できます。</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="columns" data-component="column-list">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Column</p>
+            <h2>エンジニアのキャリア・案件コラム</h2>
+          </div>
+        </div>
+        <div class="article-grid">
+          <article class="article-card">
+            <span class="label">商流・契約</span>
+            <h3>フリーランス案件で確認したい商流と契約条件</h3>
+            <p>単価だけで判断しないために、事前に確認したい項目を整理します。</p>
+            <div class="card-footer"><span>2026.06.19</span><a class="text-link" href="column-detail.html">読む</a></div>
+          </article>
+          <article class="article-card">
+            <span class="label">転職</span>
+            <h3>転職するか迷うエンジニアが最初に整理すべきこと</h3>
+            <p>応募前に、年収、技術、環境、働き方の優先順位を見直します。</p>
+            <div class="card-footer"><span>2026.06.19</span><a class="text-link" href="column-detail.html">読む</a></div>
+          </article>
+          <article class="article-card">
+            <span class="label">企業向け</span>
+            <h3>業務委託人材を活用するときの要件定義</h3>
+            <p>必要なスキル、期間、成果物、契約形態を明確にする考え方です。</p>
+            <div class="card-footer"><span>2026.06.19</span><a class="text-link" href="column-detail.html">読む</a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="consultation" data-component="consultation-form">
+      <div class="container">
+        <div class="split">
+          <div class="split-copy">
+            <p class="eyebrow">Consultation</p>
+            <h2>無料相談フォーム</h2>
+            <p>フリーランス案件、正社員転職、企業の人材相談を同じフォームから受け付けます。OWLet側のフォーム機能に接続しやすいname属性で設計しています。</p>
+            <div class="notice">
+              掲載している案件・求人情報は掲載時点の内容です。募集状況、条件、契約形態、選考内容は変更となる場合があります。正式な条件は個別提案時にご確認ください。
+            </div>
+          </div>
+          <form class="form-card" data-demo-form novalidate>
+            <div class="field-grid">
+              <fieldset class="field field-full">
+                <legend>相談区分 <span class="required">必須</span></legend>
+                <div class="radio-group">
+                  <label><input type="radio" name="inquiry_type" value="freelance" required> フリーランス案件</label>
+                  <label><input type="radio" name="inquiry_type" value="career"> 正社員転職</label>
+                  <label><input type="radio" name="inquiry_type" value="business"> 企業相談</label>
+                </div>
+              </fieldset>
+              <div class="field">
+                <label for="full_name">氏名 <span class="required">必須</span></label>
+                <input id="full_name" name="full_name" type="text" autocomplete="name" required>
+              </div>
+              <div class="field">
+                <label for="email">メールアドレス <span class="required">必須</span></label>
+                <input id="email" name="email" type="email" autocomplete="email" required>
+              </div>
+              <div class="field">
+                <label for="current_status">現在の状況 <span class="required">必須</span></label>
+                <select id="current_status" name="current_status" required>
+                  <option value="">選択してください</option>
+                  <option>会社員</option>
+                  <option>フリーランス</option>
+                  <option>離職中</option>
+                  <option>企業担当者</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="desired_role">希望職種</label>
+                <select id="desired_role" name="desired_role">
+                  <option value="">選択してください</option>
+                  <option>バックエンド</option>
+                  <option>フロントエンド</option>
+                  <option>PM・PMO</option>
+                  <option>インフラ</option>
+                  <option>データ</option>
+                </select>
+              </div>
+              <div class="field field-full">
+                <label for="message">相談内容 <span class="required">必須</span></label>
+                <textarea id="message" name="message" rows="5" required placeholder="希望条件、スキル、採用したい職種などをご記入ください。"></textarea>
+              </div>
+              <div class="field field-full">
+                <label><input name="privacy_agreement" type="checkbox" required> プライバシーポリシーを確認し、個人情報の取り扱いに同意します。 <span class="required">必須</span></label>
+              </div>
+            </div>
+            <button class="btn btn-primary btn-full" type="submit">入力内容を送信する</button>
+            <p class="form-message" data-form-message aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" data-component="faq-accordion">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">FAQ</p>
+            <h2>よくある質問</h2>
+          </div>
+        </div>
+        <div class="faq-list">
+          <article class="faq-item">
+            <button class="faq-question" type="button" data-faq-button aria-expanded="false" aria-controls="faq-1">フリーランスと転職のどちらで相談すべきか決まっていません。</button>
+            <div class="faq-answer" id="faq-1"><p>決まっていない段階で問題ありません。現在の状況、希望年収、働き方、技術志向を整理し、両方の選択肢を比較します。</p></div>
+          </article>
+          <article class="faq-item">
+            <button class="faq-question" type="button" data-faq-button aria-expanded="false" aria-controls="faq-2">無理に応募や面談を勧められることはありますか。</button>
+            <div class="faq-answer" id="faq-2"><p>希望に合わない案件や求人への応募を前提に進めることはありません。条件や懸念点を確認したうえで提案します。</p></div>
+          </article>
+          <article class="faq-item">
+            <button class="faq-question" type="button" data-faq-button aria-expanded="false" aria-controls="faq-3">企業側は正社員採用と業務委託の両方を相談できますか。</button>
+            <div class="faq-answer" id="faq-3"><p>相談できます。必要なスキル、期間、契約形態、体制に合わせて、正社員紹介と業務委託人材の両面から検討します。</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-compact" data-component="final-cta">
+      <div class="container">
+        <div class="cta-panel">
+          <div>
+            <h2>まだ条件が固まっていなくても、相談できます。</h2>
+            <p>案件、転職、採用のどれから話すべきかを一緒に整理します。</p>
+          </div>
+          <a class="btn btn-secondary" href="consultation.html">無料で相談する</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" data-component="common-footer">
+    <div class="footer-inner">
+      <div>
+        <div class="footer-title">Fellowship Engineer Hub</div>
+        <p>株式会社フェローシップが運営する、ITエンジニア向け案件紹介・転職支援サービスです。</p>
+        <p>有料職業紹介事業 許可番号: 13-ユ-300394<br>労働者派遣事業 許可番号: 派13-300541</p>
+      </div>
+      <div>
+        <div class="footer-title">個人向け</div>
+        <ul><li><a href="freelance.html">フリーランス支援</a></li><li><a href="career.html">転職支援</a></li><li><a href="consultation.html">無料相談</a></li></ul>
+      </div>
+      <div>
+        <div class="footer-title">企業向け</div>
+        <ul><li><a href="business.html">企業向け支援</a></li><li><a href="business.html#services">支援メニュー</a></li><li><a href="consultation.html">企業相談</a></li></ul>
+      </div>
+      <div>
+        <div class="footer-title">サイト情報</div>
+        <ul><li><a href="company.html">会社概要</a></li><li><a href="privacy.html">プライバシーポリシー</a></li><li><a href="terms.html">利用規約</a></li></ul>
+      </div>
+    </div>
+    <div class="legal-line">
+      <div class="legal-line-inner"><span>© Fellowship Inc.</span><span>掲載情報は掲載・更新時点の内容です。</span></div>
+    </div>
+  </footer>
+
+  <div class="fixed-mobile-cta" aria-label="固定CTA">
+    <a class="btn btn-secondary" href="projects.html">案件を見る</a>
+    <a class="btn btn-primary" href="consultation.html">無料相談</a>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
