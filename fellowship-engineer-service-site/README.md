@@ -19,8 +19,14 @@
 - `privacy.html` / `terms.html` / `company.html`: 法務・会社概要ページ
 - `assets/css/styles.css`: 共通CSS
 - `assets/js/main.js`: 共通JavaScript
-- `assets/img/fellowship-engineer-hero.png`: ChatGPT生成のヒーロー画像
+- `assets/img/brand/`: Fellowship公式ロゴ、favicon、Web軽量化済み受付写真
 - `components/owlet-components.html`: OWLet移植用コンポーネント抜粋
+
+## ブランド反映
+
+- メインカラーは公式指定に合わせ、Gray `#B4BCC3`、Indigo `#182E60`、Blue `#0083FF` を中心にしています。
+- ヘッダーは公式FELLOWSHIPロゴとサービス名 `Engineer Hub` の組み合わせです。
+- FV背景写真はDrive提供写真をWeb用に軽量化した派生画像のみ使用しています。
 
 ## ローカル確認
 
