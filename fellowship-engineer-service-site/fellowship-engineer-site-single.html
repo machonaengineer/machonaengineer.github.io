@@ -308,6 +308,7 @@ button {
   font-size: clamp(34px, 5vw, 58px);
   line-height: 1.18;
   letter-spacing: 0;
+  overflow-wrap: anywhere;
 }
 
 .hero-lead,
@@ -316,6 +317,7 @@ button {
   color: #314157;
   font-size: 17px;
   line-height: 2;
+  overflow-wrap: anywhere;
 }
 
 .hero-actions,
@@ -351,9 +353,9 @@ button {
 
 .hero-routes {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 12px;
-  width: min(100% - 32px, var(--container));
+  width: min(100% - 32px, 940px);
   margin: -38px auto 0;
   position: relative;
   z-index: 3;
@@ -1169,7 +1171,8 @@ button {
   }
 
   .header-inner {
-    width: min(100% - 24px, var(--container));
+    width: calc(100vw - 24px);
+    max-width: 360px;
   }
 
   .brand {
@@ -1214,19 +1217,29 @@ button {
   }
 
   .hero-inner {
-    width: min(100% - 24px, var(--container));
+    width: calc(100vw - 24px);
+    max-width: 360px;
     padding: 48px 0 34px;
+  }
+
+  .hero-content {
+    width: 100%;
+    max-width: 100%;
   }
 
   .hero h1,
   .page-hero h1 {
-    font-size: 34px;
+    font-size: 28px;
+    line-break: anywhere;
+    word-break: break-all;
   }
 
   .hero-lead,
   .page-hero .lead {
     font-size: 15px;
     line-height: 1.9;
+    line-break: anywhere;
+    word-break: break-all;
   }
 
   .hero-actions,
@@ -1265,7 +1278,8 @@ button {
   }
 
   .hero-routes {
-    width: min(100% - 24px, var(--container));
+    width: calc(100vw - 24px);
+    max-width: 360px;
     margin-top: 0;
     padding-top: 18px;
   }
@@ -1279,7 +1293,8 @@ button {
   }
 
   .container {
-    width: min(100% - 24px, var(--container));
+    width: calc(100vw - 24px);
+    max-width: 360px;
   }
 
   .section-heading {
@@ -1393,13 +1408,6 @@ button {
         <span>
           <h2>正社員転職を相談する</h2>
           <p>応募前のキャリア整理から、求人提案、選考支援まで対応します。</p>
-        </span>
-      </a>
-      <a class="route-card" href="#business">
-        <span class="route-icon" aria-hidden="true">03</span>
-        <span>
-          <h2>企業として人材を相談する</h2>
-          <p>正社員採用、業務委託人材、プロジェクト体制づくりを支援します。</p>
         </span>
       </a>
     </section>

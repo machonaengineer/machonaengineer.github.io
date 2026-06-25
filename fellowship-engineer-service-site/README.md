@@ -43,6 +43,11 @@ python -m http.server 4173
 http://localhost:4173/
 ```
 
+## 公開方針
+
+- 本番公開は株式会社フェローシップ管理ドメインで行う想定です。
+- GitHub Pages は関係者確認用のプレビューとして扱い、本番URLとしては利用しません。
+
 ## OWLet実装メモ
 
 - `data-component` 属性単位でブロックを分割できます。
